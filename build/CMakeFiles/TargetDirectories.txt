@@ -1,0 +1,3 @@
+/home/gyc/my_muduo/build/CMakeFiles/mymuduo.dir
+/home/gyc/my_muduo/build/CMakeFiles/edit_cache.dir
+/home/gyc/my_muduo/build/CMakeFiles/rebuild_cache.dir

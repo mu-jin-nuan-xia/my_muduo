@@ -1,0 +1,1 @@
+/usr/bin/g++  -g -std=c++11 -g -rdynamic CMakeFiles/Timestamp_exec.dir/Timestamp.o -o Timestamp_exec 
